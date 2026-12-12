@@ -582,6 +582,8 @@ html:not(.js) .header-inner { flex-wrap: wrap; padding-block: var(--space-1); }
 .case-card dl { margin: 0; font-size: var(--fs-sm); }
 .case-card dt { font-weight: 600; color: var(--c-primary); }
 .case-card dd { margin: 0 0 0.5rem; color: var(--c-muted); }
+.case-summary { margin: 0.25rem 0 0; font-size: var(--fs-sm); color: var(--c-muted); }
+.grid-work { align-items: start; }
 
 /* ---------- 14. Team ---------- */
 .team-card { align-items: flex-start; }
